@@ -152,7 +152,7 @@
         </div>
 
         <!-- Individual absences -->
-        <ul class="mt-4 divide-y divide-gray-100 dark:divide-[hsl(215,20%,22%)]">
+        <ul class="mt-4 max-h-96 overflow-y-auto pr-2 dark:[scrollbar-color:hsl(215,20%,30%)_transparent] divide-y divide-gray-100 dark:divide-[hsl(215,20%,22%)]">
           @for (entry of absenceEntries(); track entry.id) {
             <li class="py-2.5 flex items-start gap-3">
               <span class="mt-1.5 h-2.5 w-2.5 rounded-full flex-shrink-0" [style.background-color]="entry.color"></span>
